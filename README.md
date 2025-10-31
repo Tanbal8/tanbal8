@@ -18,8 +18,8 @@ Here are some ideas to get you started:
 
 
 
-[![Anurag’s github stats](https://github-readme-stats.vercel.app/api?username=Horadmard)](https://github.com/Horadmard)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Horadmard&layout=compact)](https://github.com/Horadmard)
+[![Anurag’s github stats](https://github-readme-stats.vercel.app/api?username=Tanbal8)](https://github.com/Tanbal8)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Tanbal8&layout=compact)](https://github.com/Tanbal8)
 
 <br />
 <br />
